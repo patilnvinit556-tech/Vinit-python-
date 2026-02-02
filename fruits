@@ -1,0 +1,11 @@
+import APPEND
+import pop
+import sort 
+fruits = ["apple", "banana", "cherry", "date", "strawberry"]
+APPEND("orange")
+pop("banana")
+sort()
+print(fruits[1:4])  
+print(fruits[:3])
+print(fruits[2:])
+print(fruits[2])
